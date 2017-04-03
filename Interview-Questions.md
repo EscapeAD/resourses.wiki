@@ -63,6 +63,7 @@ Too negative about the drawbacks of microservices. Unable to articulate ways in 
 Underestimates the advantage of independently scalable microservices.
 
 #### What is the benefits of dependency injection?
+https://www.youtube.com/watch?v=0X1Ns2NRfks
 
 ## Testing 
 Do you have any experience with testing?
