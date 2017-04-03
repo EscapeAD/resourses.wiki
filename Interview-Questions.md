@@ -1,11 +1,12 @@
-Tell me about yourself?
-What does CORS stand for and what issue does it address?
-What frontend technology do you use, and what is your opinion on using frontend frameworks?
-What is a http request?
-What does * { box-sizing: border-box; } do? What are its advantages?
-Explain "hoisting"
-Describe event bubbling.
-What is the difference between == and ===?
+
+#### Tell me about yourself?
+#### What does CORS stand for and what issue does it address?
+#### What frontend technology do you use, and what is your opinion on using frontend frameworks?
+#### What is a http request?
+#### What does * { box-sizing: border-box; } do? What are its advantages?
+#### Explain "hoisting"
+#### Describe event bubbling.
+#### What is the difference between == and ===?
 
 ## Design Patterns?
 
