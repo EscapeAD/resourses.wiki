@@ -18,6 +18,8 @@ triple includes type
 #### What does “favor object composition over class inheritance” mean?
 https://www.youtube.com/watch?time_continue=23&v=wfMtDGfHWpA
 #### What are the pros and cons of monolithic vs microservice architectures?
+
+```
 A monolithic architecture means that your app is written as one cohesive unit of code whose components are designed to work together, sharing the same memory space and resources.
 A microservice architecture means that your app is made up of lots of smaller, independent applications capable of running in their own memory space and scaling independently from each other across potentially many separate machines.
 
@@ -59,6 +61,7 @@ Unaware or impractical about the additional overhead of microservices.
 Unaware of the additional performance overhead caused by IPC and network communication for microservices.
 Too negative about the drawbacks of microservices. Unable to articulate ways in which to decouple monolithic apps such that they’re easy to split into microservices when the time comes.
 Underestimates the advantage of independently scalable microservices.
+```
 
 #### What is the benefits of dependency injection?
 
