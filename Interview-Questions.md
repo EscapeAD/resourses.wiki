@@ -18,7 +18,7 @@ triple includes type
 #### What does “favor object composition over class inheritance” mean?
 https://www.youtube.com/watch?time_continue=23&v=wfMtDGfHWpA
 #### What are the pros and cons of monolithic vs microservice architectures?
-
+taken from: https://medium.com/javascript-scene/10-interview-questions-every-javascript-developer-should-know-6fa6bdf5ad95
 
 A monolithic architecture means that your app is written as one cohesive unit of code whose components are designed to work together, sharing the same memory space and resources.
 A microservice architecture means that your app is made up of lots of smaller, independent applications capable of running in their own memory space and scaling independently from each other across potentially many separate machines.
