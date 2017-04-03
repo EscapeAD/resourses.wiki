@@ -1,6 +1,7 @@
 
 #### Tell me about yourself?
 #### What does CORS stand for and what issue does it address?
+Cross-origin resource sharing (CORS) is a standard for accessing web resources on different domains. CORS allows web scripts to interact more openly with content outside of the original domain, leading to better integration between web services.
 #### What frontend technology do you use, and what is your opinion on using frontend frameworks?
 #### What is a http request?
 #### What does * { box-sizing: border-box; } do? What are its advantages?
