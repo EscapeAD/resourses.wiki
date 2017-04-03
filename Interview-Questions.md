@@ -10,15 +10,15 @@
 
 ## Design Patterns?
 
-### What does “favor object composition over class inheritance” mean?
+#### What does “favor object composition over class inheritance” mean?
 https://www.youtube.com/watch?time_continue=23&v=wfMtDGfHWpA
-What are the pros and cons of monolithic vs microservice architectures?
-What is the benefits of dependency injection?
+#### What are the pros and cons of monolithic vs microservice architectures?
+#### What is the benefits of dependency injection?
 
 ## Testing 
 Do you have any experience with testing?
 
 ## React:
-Whats the differences between state and prop?
-How to apply validation on Props in ReactJS? 
+#### Whats the differences between state and prop?
+#### How to apply validation on Props in ReactJS? 
 
